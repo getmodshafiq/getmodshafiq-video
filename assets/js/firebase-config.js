@@ -1,12 +1,12 @@
-// 1) Firebase Console > Project settings > Your apps > Web app: copy config values below.
-// 2) Replace ADMIN_UID with the UID of the admin account you create in Firebase Authentication.
-// Never put a service-account key or private server secret in this file.
+
 export const firebaseConfig = {
-  apiKey: "PASTE_YOUR_FIREBASE_API_KEY",
-  authDomain: "PASTE_YOUR_PROJECT.firebaseapp.com",
-  projectId: "PASTE_YOUR_PROJECT_ID",
-  storageBucket: "PASTE_YOUR_PROJECT.appspot.com",
-  messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID",
-  appId: "PASTE_YOUR_FIREBASE_APP_ID"
+  apiKey: "AIzaSyCynKffVXWn-6gLQqoPxl2uImLLKTVG08E",
+  authDomain: "getmodshafiq-video.firebaseapp.com",
+  projectId: "getmodshafiq-video",
+  storageBucket: "getmodshafiq-video.firebasestorage.app",
+  messagingSenderId: "1061728974702",
+  appId: "1:1061728974702:web:7c39b6ef18959736feb37f",
+  measurementId: "G-JCY0WLDJXH"
 };
-export const ADMIN_UID = "PASTE_ADMIN_AUTH_UID";
+
+export const ADMIN_UID = "Z2J5eunkyafPICMG6c4d4GgbrRP2";
